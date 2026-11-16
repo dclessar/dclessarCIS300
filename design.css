@@ -101,6 +101,7 @@ main ul {
     list-style-image: url(marker.gif)
 }
 main {
+    font-size: 125%;
     padding-top: 1px;
     padding-right: 20px;
     padding-bottom: 20px;
@@ -142,27 +143,24 @@ footer {
     background-image: linear-gradient(to bottom, #FFFFFF, #90C7E3);
     /* box-shadow: 3px 3px #333333; */
 }
-#homehero {
+/* #homehero {
     height: 300px;
     background-image: url(coast2.jpg);
     background-size: 100% 100%;
     background-repeat: no-repeat;
-    /* margin-left: 190px; */
 }
 #yurthero {
     height: 300px;
     background-image: url(yurt.jpg);
     background-size: 100% 100%;
     background-repeat: no-repeat;
-    /* margin-left: 190px; */
 }
 #trailhero {
     height: 300px;
     background-image: url(trail.jpg);
     background-size: 100% 100%;
     background-repeat: no-repeat;
-    /* margin-left: 190px; */
-}
+} */
 @media (min-width: 600px) {
     nav ul {
         display: flex;
@@ -226,6 +224,21 @@ footer {
         grid-area: hero;
     }
 }
-/* @supports (display: grid) {
-    
-} */
+
+table {
+    border: 2px solid #426fae;
+    border-collapse: collapse;
+}
+td, th {
+    padding: 0.5em;
+    border: 2px solid #426fae;
+}
+td {
+    text-align: center;
+}
+.text {
+    text-align: left;
+}
+tr:nth-of-type(odd) {
+    background-color: #F5FAFC
+}
