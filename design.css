@@ -17,8 +17,6 @@
 
 body {
     background-color: #ffffff;
-    /* background-image: linear-gradient(to bottom, #FFFFFF, #90C7E3);
-    background-repeat: no-repeat; */
     color: #081611;
     font-family: Arial, Helvetica, sans-serif;
 }
@@ -29,9 +27,6 @@ header {
     background-position: right;
     background-repeat: no-repeat;
     text-align: center;
-    /* height: 120px; */
-    /* padding-top: 30px; */
-    /* padding-left: 3em; */
 }
 header a:link {
     color: #FFFFFF;
@@ -54,8 +49,6 @@ nav {
     text-align: center;
     padding: 0;
     font-size: 120%;
-    /* float: left; */
-    /* width: 160px; */
 }
 nav a {
     text-decoration: none;
@@ -82,7 +75,6 @@ h1 {
     margin-top: 0.5em;
     margin-bottom: 0.5em;
     font-family: Georgia, "Times New Roman", serif;
-    /* font-size: 3em; */
     letter-spacing: 0.25em
 }
 h2 {
@@ -111,12 +103,7 @@ main {
     background-color: #e1f4ec;
     overflow: auto;
 }
-/* section {
-    float: left;
-    width: 33%;
-    padding-left: 2em;
-    padding-right: 2em;
-} */
+
 footer {
     font-size: 75%;
     font-style: italic;
@@ -134,33 +121,9 @@ footer {
     font-size: 90%
 }
 #wrapper {
-    /* width: 80%; */
-    /* min-width: 960px; */
-    /* max-width: 2048px; */
-    /* margin: auto; */
     background-color: #90C7E3;
-    /* border: 1px solid #000033; */
     background-image: linear-gradient(to bottom, #FFFFFF, #90C7E3);
-    /* box-shadow: 3px 3px #333333; */
 }
-/* #homehero {
-    height: 300px;
-    background-image: url(coast2.jpg);
-    background-size: 100% 100%;
-    background-repeat: no-repeat;
-}
-#yurthero {
-    height: 300px;
-    background-image: url(yurt.jpg);
-    background-size: 100% 100%;
-    background-repeat: no-repeat;
-}
-#trailhero {
-    height: 300px;
-    background-image: url(trail.jpg);
-    background-size: 100% 100%;
-    background-repeat: no-repeat;
-} */
 @media (min-width: 600px) {
     nav ul {
         display: flex;
@@ -192,11 +155,9 @@ footer {
         box-shadow: 3px 3px #333333;
     }
     nav {
-        /* padding-left: 1em; */
         text-align: center;
     }
     nav ul {
-        /* flex-direction: column; */
         padding-top: 1em;
         padding-bottom: 1em;
     }
