@@ -24,4 +24,26 @@
             <li><a href="q&a.html">Q&A</a></li>
         </ul>
     </nav>
+
+    <main>
+
+        <h3>My Questions and your Answers</h3>
+
+            <form method="post">
+                <label for="myName">*Who are you? </label>
+                <input type="text" id="myName" name="myName" required>
+
+                <label for="myRating">*How would you rate my website from 1 - 10? </label>
+                <input type="number" id="myRating" name="myRating" min="1" max="10">
+
+                <label for="myPizza">*Do you think it's weird to put ketchup on pizza? </label>
+                <input type="text" id="myPizza" name="myPizza" required>
+
+                <label for="myComments">*Any Questions or Comments for me? </label>
+                <textarea id="myComments" name="myComments" rows="3" cols="30"></textarea>
+
+                <input type="submit" value="Submit">
+            </form>
+
+    </main>
 </body>
